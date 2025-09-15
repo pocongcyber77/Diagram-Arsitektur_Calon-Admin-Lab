@@ -1,0 +1,189 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <title>Web App Cyber Security Architecture - Presentation</title>
+    <meta name="description" content="Interactive enterprise architecture presentation">
+
+    <!-- FullPage.js CSS -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/fullPage.js/4.0.20/fullpage.min.css" integrity="sha512-E8H2f7j2bKkS8s3/gwGqkqQ2jSkh8W2rQyktxX0S2kGg6d2gZb7x1T3k8W4m6JpGqXg0B2qkZ7rU8JY0QK1vSw==" crossorigin="anonymous" referrerpolicy="no-referrer" />
+
+    <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+    <header class="site-header">
+        <div class="branding">
+            <h1>Diagram Rancangan Web App Cyber Security</h1>
+            <p class="tagline"> Fanbase Bang Rafi Afnaan • Referensi: T-Guard Framework • Tools: Open-source</p>
+        </div>
+        <div class="header-actions">
+            <button id="mobileMenuToggle" class="btn" aria-label="Buka navigasi" aria-controls="sideNav" aria-expanded="false">☰</button>
+            <button id="themeToggle" class="btn" aria-label="Toggle tema">🌙</button>
+            <button id="printBtn" class="btn" aria-label="Export PDF">🖨️</button>
+        </div>
+    </header>
+
+    <nav id="sideNav" class="side-nav" aria-label="Navigasi diagram">
+        <ul>
+            <li><a href="#overview">Overview</a></li>
+            <li><a href="#high-level">High-Level</a></li>
+            <li><a href="#data-flow-a">Data Flow A</a></li>
+            <li><a href="#data-flow-b">Data Flow B</a></li>
+            <li><a href="#process-flow">Process Flow</a></li>
+            <li><a href="#api-arch">API Arch</a></li>
+            <li><a href="#security">Security</a></li>
+            <li><a href="#infrastructure">Infrastructure</a></li>
+            <li><a href="#testing">Testing</a></li>
+        </ul>
+    </nav>
+
+    <main id="fullpage">
+        <!-- Section 0: Overview / Beranda -->
+        <section class="section" data-anchor="overview">
+            <div class="section-inner">
+                <h2>Overview</h2>
+                <p class="lead">
+                   Diagram Rancangan Web App Cyber Security yang berfokus untuk melakukan scanning terhadap kerentanan hanya dengan input URL website target. Memanfaatkan tools open-source dan mengacu pada kerangka kerja T-Guard untuk orkestrasi, automasi, dan pelaporan.
+                </p>
+                <ul class="overview-points">
+                    <li><strong>Tujuan</strong>: Deteksi kerentanan cepat dan terstruktur.</li>
+                    <li><strong>Input</strong>: URL target.</li>
+                    <li><strong>Output</strong>: Temuan, tingkat risiko, rekomendasi mitigasi.</li>
+                    <li><strong>Komponen</strong>: Collector, Orchestrator, Scanner, Storage, API, Dashboard.</li>
+                </ul>
+                <p class="note">Biar saya ga pengangguran .</p>
+            </div>
+        </section>
+
+        <!-- Section 1: High-Level Architecture (diagram1.svg) -->
+        <section class="section" data-anchor="high-level">
+            <div class="section-inner">
+                <h2>High-Level Architecture</h2>
+                <p class="desc">Gambaran komponen utama dan interaksi pada tingkat enterprise.</p>
+                <div class="svg-wrapper">
+                    <div class="svg-stage" data-src="Diagram/1. System Architecture (gabung).svg"></div>
+                </div>
+                <div class="section-tools">
+                    <a class="btn" download href="Diagram/1. System Architecture (gabung).svg">Download SVG</a>
+                </div>
+            </div>
+        </section>
+
+        <!-- Section 2: Data Flow A (diagram2.svg) -->
+        <section class="section" data-anchor="data-flow-a">
+            <div class="section-inner">
+                <h2>Data Flow (Ingestion)</h2>
+                <p class="desc">Aliran data dari input URL menuju modul kolektor dan orkestrator.</p>
+                <div class="svg-wrapper">
+                    <div class="svg-stage" data-src="Diagram/2.1 Data Flow Diagram.svg"></div>
+                </div>
+                <div class="section-tools">
+                    <a class="btn" download href="Diagram/2.1 Data Flow Diagram.svg">Download SVG</a>
+                </div>
+            </div>
+        </section>
+
+        <!-- Section 3: Data Flow B (diagram3.svg) -->
+        <section class="section" data-anchor="data-flow-b">
+            <div class="section-inner">
+                <h2>Data Flow (Scanning)</h2>
+                <p class="desc">Eksekusi pipeline scanning dan normalisasi hasil.</p>
+                <div class="svg-wrapper">
+                    <div class="svg-stage" data-src="Diagram/2.2 Data Flow Diagram.svg"></div>
+                </div>
+                <div class="section-tools">
+                    <a class="btn" download href="Diagram/2.2 Data Flow Diagram.svg">Download SVG</a>
+                </div>
+            </div>
+        </section>
+
+        <!-- Section 4: Process Flow (diagram4.svg) -->
+        <section class="section" data-anchor="process-flow">
+            <div class="section-inner">
+                <h2>Process Flow</h2>
+                <p class="desc">Urutan proses dari input, validasi, eksekusi, hingga pelaporan.</p>
+                <div class="svg-wrapper">
+                    <div class="svg-stage" data-src="Diagram/3. Process Flow Diagram.svg"></div>
+                </div>
+                <div class="section-tools">
+                    <a class="btn" download href="Diagram/3. Process Flow Diagram.svg">Download SVG</a>
+                </div>
+            </div>
+        </section>
+
+        <!-- Section 5: API Architecture (diagram5.svg) -->
+        <section class="section" data-anchor="api-arch">
+            <div class="section-inner">
+                <h2>API Architecture</h2>
+                <p class="desc">Lapisan API, autentikasi, rate limiting, dan integrasi pelaporan.</p>
+                <div class="svg-wrapper">
+                    <div class="svg-stage" data-src="Diagram/4. API Architecture Diagram.svg"></div>
+                </div>
+                <div class="section-tools">
+                    <a class="btn" download href="Diagram/4. API Architecture Diagram.svg">Download SVG</a>
+                </div>
+            </div>
+        </section>
+
+        <!-- Section 6: Security Architecture (diagram6.svg) -->
+        <section class="section" data-anchor="security">
+            <div class="section-inner">
+                <h2>Security Architecture</h2>
+                <p class="desc">Kontrol keamanan, IAM, secrets, isolasi, dan monitoring.</p>
+                <div class="svg-wrapper">
+                    <div class="svg-stage" data-src="Diagram/5. Security Architecture Diagram.svg"></div>
+                </div>
+                <div class="section-tools">
+                    <a class="btn" download href="Diagram/5. Security Architecture Diagram.svg">Download SVG</a>
+                </div>
+            </div>
+        </section>
+
+        <!-- Section 7: Infrastructure (diagram7.svg) -->
+        <section class="section" data-anchor="infrastructure">
+            <div class="section-inner">
+                <h2>Infrastructure</h2>
+                <p class="desc">Komponen infrastruktur: jaringan, compute, storage, dan CI/CD.</p>
+                <div class="svg-wrapper">
+                    <div class="svg-stage" data-src="Diagram/6. Infrastructure Diagram.svg"></div>
+                </div>
+                <div class="section-tools">
+                    <a class="btn" download href="Diagram/6. Infrastructure Diagram.svg">Download SVG</a>
+                </div>
+            </div>
+        </section>
+
+        <!-- Section 8: Testing Diagram (extra navigation target) -->
+        <section class="section" data-anchor="testing">
+            <div class="section-inner">
+                <h2>Testing</h2>
+                <p class="desc">Strategi pengujian: unit, integrasi, keamanan, dan beban.</p>
+                <div class="svg-wrapper">
+                    <div class="svg-stage" data-src="Diagram/7. Testing Diagram.svg"></div>
+                </div>
+                <div class="section-tools">
+                    <a class="btn" download href="Diagram/7. Testing Diagram.svg">Download SVG</a>
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <footer class="site-footer">
+        <div class="footer-inner">
+            <span>© 2025 Fanbase Bang Rafi Afnaan</span>
+            <a class="btn-link" id="downloadPdfLink" href="#">Download PDF</a>
+            <a class="btn-link" href="https://www.tiktok.com/@ahmadasoy77_">Wong Pelayaran</a>
+        </div>
+    </footer>
+
+    <!-- Libraries -->
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/fullPage.js/4.0.20/fullpage.min.js" integrity="sha512-Wq5qg3kKxP8S1k2QqQ9kC3G0R2o0l7e1wqk6z+6o1a9zQ5H8Xy9H2Oqk6qzB0lC1Y9l8GJbQyE3j2xw9m1g6WQ==" crossorigin="anonymous" referrerpolicy="no-referrer"></script>
+    <script src="https://unpkg.com/@panzoom/panzoom/dist/panzoom.min.js"></script>
+    
+    <!-- App -->
+    <script src="js/main.js"></script>
+</body>
+<noscript>Silakan aktifkan JavaScript untuk mendapatkan Pap Ardhi.</noscript>
+</html>
+

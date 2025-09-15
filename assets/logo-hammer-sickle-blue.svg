@@ -1,0 +1,16 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 128 128">
+	<defs>
+		<style>
+			.logo-fill { fill: #2563eb; }
+		</style>
+	</defs>
+	<!-- Simple stylized hammer and sickle in blue -->
+	<g class="logo-fill">
+		<!-- Sickle (crescent) -->
+		<path d="M84 20c-22 0-40 18-40 40 0 12 5 22 13 29-14-6-24-20-24-36 0-22 18-40 40-40 10 0 19 3 26 9-4-1-8-2-12-2z"/>
+		<!-- Hammer handle -->
+		<rect x="58" y="40" width="10" height="60" rx="3" transform="rotate(45 63 70)"/>
+		<!-- Hammer head -->
+		<rect x="48" y="30" width="30" height="14" rx="3" transform="rotate(45 63 37)"/>
+	</g>
+</svg>
